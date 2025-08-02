@@ -1,0 +1,8 @@
+2025-07-30 09:08:46,483 - INFO - Data inserted from CSV.
+2025-08-01 08:55:04,714 - ERROR - Error: MySQL Connection not available.
+2025-08-01 08:55:17,846 - ERROR - Error: MySQL Connection not available.
+2025-08-01 08:55:37,870 - ERROR - Error: MySQL Connection not available.
+2025-08-01 08:57:55,190 - INFO - Data inserted from CSV.
+2025-08-01 08:58:05,551 - WARNING - No records found for disaster type: 4
+2025-08-01 16:03:49,794 - INFO - Data exported to CSV.
+2025-08-01 16:19:18,324 - WARNING - No records found for disaster type: Abcd
